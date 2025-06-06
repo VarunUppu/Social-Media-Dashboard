@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { BarChart3 } from "lucide-react";
-import { SiFacebook, SiInstagram, SiTwitter } from "react-icons/si";
+import { SiFacebook, SiInstagram, SiX } from "react-icons/si";
 import type { Platform } from "@shared/schema";
 
 interface PlatformSidebarProps {
@@ -44,7 +44,7 @@ export function PlatformSidebar({ activePlatform, onPlatformChange, connectionSt
     {
       id: 'twitter' as Platform,
       name: 'Twitter',
-      icon: SiTwitter,
+      icon: SiX,
       color: 'text-[#1DA1F2]',
       bgColor: 'bg-[#1DA1F2]',
       borderColor: 'border-gray-200 dark:border-gray-700',
