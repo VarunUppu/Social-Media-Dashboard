@@ -1,7 +1,7 @@
 import { MetricsCard } from "./MetricsCard";
 import { AnalyticsChart } from "./AnalyticsChart";
 import { Users, Heart, Eye, BarChart3 } from "lucide-react";
-import { SiFacebook, SiInstagram, SiTwitter } from "react-icons/si";
+import { SiFacebook, SiInstagram, SiX } from "react-icons/si";
 import type { DashboardMetrics } from "@shared/schema";
 
 interface OverviewDashboardProps {
@@ -128,7 +128,7 @@ export function OverviewDashboard({ metrics }: OverviewDashboardProps) {
               },
               {
                 platform: 'Twitter',
-                icon: SiTwitter,
+                icon: SiX,
                 color: 'bg-[#1DA1F2]',
                 metrics: metrics.platforms.twitter,
                 change: '-0.5%'

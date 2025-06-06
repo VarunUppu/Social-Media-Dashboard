@@ -1,6 +1,6 @@
 import { AnalyticsChart } from "./AnalyticsChart";
 import { Card, CardContent } from "@/components/ui/card";
-import { SiFacebook, SiInstagram, SiTwitter } from "react-icons/si";
+import { SiFacebook, SiInstagram, SiX } from "react-icons/si";
 import type { Platform, PlatformMetrics } from "@shared/schema";
 
 interface PlatformDashboardProps {
@@ -36,7 +36,7 @@ export function PlatformDashboard({ platform, metrics }: PlatformDashboardProps)
     },
     twitter: {
       name: 'Twitter',
-      icon: SiTwitter,
+      icon: SiX,
       color: '#1DA1F2',
       bgColor: 'bg-[#1DA1F2]'
     }
